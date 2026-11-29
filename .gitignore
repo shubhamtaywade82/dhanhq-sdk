@@ -60,3 +60,4 @@ pip-delete-this-directory.txt
 # Distribution / packaging
 .pybuild/
 .tox/
+.omc/
