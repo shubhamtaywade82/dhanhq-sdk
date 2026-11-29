@@ -12,7 +12,7 @@ Production-grade TypeScript SDK and Node.js client for the [DhanHQ](https://dhan
 npm install @nemesis-oss/dhanhq-sdk
 ```
 
-Requires Node.js 18 or newer. Ships both ESM and CommonJS builds with
+Requires Node.js 22 or newer. Ships both ESM and CommonJS builds with
 TypeScript declarations for each.
 
 In a hurry? [`QUICKSTART.md`](QUICKSTART.md) covers the five things you'll
