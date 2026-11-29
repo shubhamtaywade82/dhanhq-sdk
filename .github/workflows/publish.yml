@@ -25,7 +25,7 @@ jobs:
       id-token: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # No registry-url: npm defaults to registry.npmjs.org, and setup-node's
       # .npmrc auth placeholder must not shadow the OIDC credential.
